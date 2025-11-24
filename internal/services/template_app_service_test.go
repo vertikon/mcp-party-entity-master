@@ -7,10 +7,10 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
-	"github.com/vertikon/mcp-hulk/internal/domain/value_objects"
+	"github.com/vertikon/mcp-party-entity-master/internal/application/dtos"
+	"github.com/vertikon/mcp-party-entity-master/internal/domain/entities"
+	"github.com/vertikon/mcp-party-entity-master/internal/domain/repositories"
+	"github.com/vertikon/mcp-party-entity-master/internal/domain/value_objects"
 )
 
 // MockTemplateRepository is a mock implementation of TemplateRepository

@@ -3,10 +3,10 @@ package grpc
 import (
 	"context"
 
-	templatev1 "github.com/vertikon/mcp-hulk/api/generated/go/template/v1"
-	"github.com/vertikon/mcp-hulk/internal/interfaces/grpc/converters"
-	"github.com/vertikon/mcp-hulk/internal/services"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	templatev1 "github.com/vertikon/mcp-party-entity-master/api/generated/go/template/v1"
+	"github.com/vertikon/mcp-party-entity-master/internal/interfaces/grpc/converters"
+	"github.com/vertikon/mcp-party-entity-master/internal/services"
+	"github.com/vertikon/mcp-party-entity-master/pkg/logger"
 	"go.uber.org/zap"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"

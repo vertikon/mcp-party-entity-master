@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
+	"github.com/vertikon/mcp-party-entity-master/internal/domain/repositories"
 )
 
 // DeployMCPInput represents input for DeployMCP use case

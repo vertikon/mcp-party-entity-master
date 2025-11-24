@@ -97,7 +97,7 @@ package main
 
 import (
     "context"
-    "github.com/vertikon/mcp-hulk/tools/validators"
+    "github.com/vertikon/mcp-party-entity-master/tools/validators"
 )
 
 func main() {

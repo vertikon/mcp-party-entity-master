@@ -6,7 +6,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-party-entity-master/pkg/logger"
 	"go.uber.org/zap"
 )
 
@@ -56,7 +56,7 @@ func DefaultLogConfig() *LogConfig {
 		Level:       LogLevelInfo,
 		Format:      "json",
 		Output:      "stdout",
-		Service:     "mcp-hulk",
+		Service:     "mcp-party-entity-master",
 		Component:   "monitoring",
 		EnableTrace: true,
 	}

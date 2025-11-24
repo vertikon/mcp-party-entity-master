@@ -1,8 +1,8 @@
 package converters
 
 import (
-	mcpv1 "github.com/vertikon/mcp-hulk/api/generated/go/mcp/v1"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
+	mcpv1 "github.com/vertikon/mcp-party-entity-master/api/generated/go/mcp/v1"
+	"github.com/vertikon/mcp-party-entity-master/internal/application/dtos"
 )
 
 // ToProtoCreateMCPRequest converts DTO to protobuf request
